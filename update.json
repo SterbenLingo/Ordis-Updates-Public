@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "published": true,
   "packageName": "com.example.alexmobile",
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "minSupportedVersionCode": 1,
-  "releaseNotes": "Автоматическое обновление Ordis 1.5.",
-  "downloadUrl": "https://github.com/SterbenLingo/Ordis-Updates-Public/releases/download/v1.5-6/Ordis-1.5-6.apk",
-  "sha256": "f5b67e58a0001adbd9441f4a7fc587eb4024b2b008e745ec3e8cbeb51f099f69",
+  "releaseNotes": "Автоматическое обновление Ordis 1.6.",
+  "downloadUrl": "https://github.com/SterbenLingo/Ordis-Updates-Public/releases/download/v1.6-7/Ordis-1.6-7.apk",
+  "sha256": "bf9b4b6f656c3a1d213d207842a38b01894e5e82f228091affeebbfd3520c1ca",
   "signingCertificateSha256": "48886745B85686D4B138F5BDB32B7A4F4B4CE95A5BE7AB9FE843848A33710607"
 }
