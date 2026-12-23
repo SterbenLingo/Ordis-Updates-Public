@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "published": false,
+  "packageName": "com.example.alexmobile",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "minSupportedVersionCode": 1,
+  "releaseNotes": "Канал обновлений подготовлен. Первая версия ещё не опубликована.",
+  "downloadUrl": null,
+  "sha256": null,
+  "signingCertificateSha256": "48886745B85686D4B138F5BDB32B7A4F4B4CE95A5BE7AB9FE843848A33710607"
+}
