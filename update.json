@@ -6,7 +6,7 @@
   "versionName": "1.0",
   "minSupportedVersionCode": 1,
   "releaseNotes": "Автоматическое обновление Ordis 1.0.",
-  "downloadUrl": "https://github.com/SterbenLingo/Ordis-Updates-Public/releases/download/v1.0-1/Ordis-1.0-1.apk",
+  "downloadUrl": "https://github.com/SterbenLingo/Ordis-Updates-Public/releases/download/v1.0-1/app-debug.apk",
   "sha256": "5a3b9798530e62538f3c699a2ee80925cd2be241de6ce8cc26065b5112e7b369",
   "signingCertificateSha256": "48886745B85686D4B138F5BDB32B7A4F4B4CE95A5BE7AB9FE843848A33710607"
 }
